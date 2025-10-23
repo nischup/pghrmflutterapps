@@ -4,7 +4,7 @@ import 'package:google_fonts/google_fonts.dart';
 import 'package:intl/intl.dart';
 import 'dart:ui' as ui;
 import 'package:meta_club_api/meta_club_api.dart';
-import 'package:slide_digital_clock/slide_digital_clock.dart';
+import 'custom_digital_clock.dart';
 
 class ShowCurrentTime extends StatelessWidget {
   final DashboardModel homeData;

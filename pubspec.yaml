@@ -80,7 +80,6 @@ dependencies:
   google_fonts: ^6.1.0
   font_awesome_flutter: ^10.1.0
   toggle_switch: ^2.0.1
-  slide_digital_clock: ^1.0.2
   easy_localization: ^3.0.2
   shimmer: ^3.0.0
   custom_timer: ^0.2.3
@@ -93,13 +92,12 @@ dependencies:
   firebase_analytics: ^10.8.10
   pull_to_refresh: ^2.0.0
   dotted_border: ^2.0.0+3
-  month_year_picker: ^0.3.0+1
   flutter_html:
   share_plus: ^9.0.0
   connectivity_plus: ^6.0.3
   flutter_screenutil: ^5.8.4
   syncfusion_flutter_gauges: ^25.1.41
-  flutter_local_notifications: ^17.1.0
+  flutter_local_notifications: ^17.2.3
   http: ^1.1.2
   rxdart: ^0.27.7
   cloud_firestore: ^4.15.4
@@ -186,3 +184,6 @@ flutter_native_splash:
   android_12:
     color: "#ffffff"
     image: assets/images/app_icon.png
+
+dependency_overrides:
+  win32: ^5.5.4

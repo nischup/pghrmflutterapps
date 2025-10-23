@@ -12,6 +12,8 @@ dependencies:
     sdk: flutter
   user_repository:
     path: '../user_repository'
+  meta_club_api:
+    path: '../meta_club_api'
   fpdart: ^1.0.0
   core:
     path: '../../core'
